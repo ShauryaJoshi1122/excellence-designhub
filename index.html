@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Excellence DesignHub</title>
+  <meta name="description" content="Excellence DesignHub - Architectural design studio specializing in residential architecture, interior styling, Vastu consultation, 3D visualization, and project management. Based in Surat, Gujarat.">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Excellence DesignHub | Architectural Design Studio">
+  <meta property="og:description" content="Designing spaces that elevate living - Residential Architecture, Interior Styling, Vastu Consultation, 3D Visualization & Project Management">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://excellence-designhub.com">
+  <meta property="og:image" content="https://excellence-designhub.com/images/hero-image.jpg">
+  <meta property="og:locale" content="en_IN">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..30,400;1,9..30,400&family=Plus+Jakarta+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS with design tokens configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#6B7280',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Excellence DesignHub", "address": {"@type": "PostalAddress", "streetAddress": "U M road, 2nd floor Thirth house , behind New tulsi kirana store Near bread liner circle, New Bhatar Rd, Surat, Gujarat 395017"}, "telephone": "098241 48449", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "55"}}
+  </script>
+  
+  <style>
+    /* Custom micro-interactions */
+    .reveal-element {
+      opacity: 1;
+      transform: none;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    
+    .reveal-element.hidden {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    
+    /* Focus states for accessibility */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #EF4444;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden bg-[var(--bg)] text-[var(--ink)] min-h-screen">
+
+  <!-- Sticky Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[var(--surface)]/80 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-[1800px] mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="7.5"/>
+          <path d="M12 2a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 6a1 1 0 0 1 1 1v4a1 1 0 0 1-2 0v-4a1 1 0 0 1 1-1zm0 10a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zm-6-8a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-6z"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight">Excellence DesignHub</span>
+      </div>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-[var(--secondary)] hover:text-[var(--primary)] transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="relative text-[var(--secondary)] hover:text-[var(--primary)] transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="relative text-[var(--secondary)] hover:text-[var(--primary)] transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="relative text-[var(--secondary)] hover:text-[var(--primary)] transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="relative text-[var(--secondary)] hover:text-[var(--primary)] transition-colors text-sm font-medium">Contact</a>
+      </nav>
+      
+      <!-- Desktop CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:098241 48449" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 text-sm font-medium text-primary hover:bg-primary/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 0 16.32a8.36 8.36 0 0 0 3.32 1.63 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A2 2 0 0 1 1.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 16 1.68a8.36 8.36 0 0 0-3.32 1.62 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A19.5 19.5 0 0 1 7 2c0 6.93 5.66 12.5 12.6 12.58z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent text-sm font-medium text-accent hover:bg-accent/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+      
+      <!-- Mobile Hamburger -->
+      <button id="mobileMenuBtn" class="md:hidden p-2" aria-controls="mobileMenu" aria-expanded="false">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-[var(--ink)]/95 top-20 md:hidden flex flex-col items-center gap-6">
+    <a href="index.html" class="text-2xl font-bold text-primary hover:text-accent transition-colors">Home</a>
+    <a href="about.html" class="text-2xl font-bold text-primary hover:text-accent transition-colors">About</a>
+    <a href="services.html" class="text-2xl font-bold text-primary hover:text-accent transition-colors">Services</a>
+    <a href="reviews.html" class="text-2xl font-bold text-primary hover:text-accent transition-colors">Reviews</a>
+    <a href="contact.html" class="text-2xl font-bold text-primary hover:text-accent transition-colors">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 relative">
+    <div class="max-w-[1800px] mx-auto px-6">
+      <!-- Benefit-driven Tagline -->
+      <p class="text-[var(--secondary)] text-sm font-medium uppercase tracking-wider mb-6">Designing spaces that elevate living</p>
+      
+      <!-- Hero Heading -->
+      <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[1.1] tracking-tight mb-6">
+        <span class="block">Excellence</span><br>
+        <span class="block text-accent">DesignHub</span>
+      </h1>
+      
+      <!-- Hero Subheading -->
+      <p class="text-[var(--secondary)] text-lg md:text-xl max-w-xl mb-8 leading-relaxed">
+        We create architectural experiences that blend functionality with aesthetics, transforming your vision into timeless spaces.
+      </p>
+      
+      <!-- Trust Pill + Dual CTAs -->
+      <div class="flex flex-col sm:flex-row gap-4 max-w-2xl">
+        <!-- Trust Pill -->
+        <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--primary)]/10 text-sm">
+          <svg class="w-4 h-4 text-[var(--accent)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v4m0 12v4m0-3a7 7 0 1 1 0-14a7 7 0 1 1 0 14"/>
+            <path d="M12 2s3 7 3 12a3 3 0 0 0 3 12v1a5 5 0 0 0 5-5h-2m-7.71-5.09a2.5 2.5 0 1 1 1.79 4.26l.71.71 2.74-2.75 1.42 1.42 2.75-2.74a2.5 2.5 0 1 1 1.21 3.54"/>
+          </svg>
+          <span class="font-medium">5.0 ★</span>
+          <span class="text-[var(--secondary)] ml-1">55 Reviews</span>
+        </div>
+        
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap gap-3">
+          <!-- Click-to-Call Button -->
+          <a href="tel:098241 48449" class="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 text-sm font-medium text-primary hover:bg-primary/20 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 0 16.32a8.36 8.36 0 0 0 3.32 1.63 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A2 2 0 0 1 1.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 16 1.68a8.36 8.36 0 0 0-3.32 1.62 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A19.5 19.5 0 0 1 7 2c0 6.93 5.66 12.5 12.6 12.58z"/>
+            </svg>
+            Call Now
+          </a>
+          
+          <!-- WhatsApp Button -->
+          <a href="https://wa.me/919824148449" class="inline-flex items-center gap-2 rounded-full border border-accent bg-accent/10 text-sm font-medium text-accent hover:bg-accent/20 transition-all">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="border-y border-slate-200/20 py-12 bg-[var(--surface)]">
+    <div class="max-w-[1800px] mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+      <div>
+        <p class="text-[var(--secondary)] text-sm uppercase tracking-wider mb-2">Trusted by Surat</p>
+        <p class="text-3xl font-bold tracking-tight">U M road, 2nd floor Thirth house</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <svg class="w-5 h-5 text-[var(--accent)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v4m0 12v4m0-3a7 7 0 1 1 0-14a7 7 0 1 1 0 14"/>
+          <path d="M12 2s3 7 3 12a3 3 0 0 0 3 12v1a5 5 0 0 0 5-5h-2m-7.71-5.09a2.5 2.5 0 1 1 1.79 4.26l.71.71 2.74-2.75 1.42 1.42 2.75-2.74a2.5 2.5 0 1 1 1.21 3.54"/>
+        </svg>
+        <div>
+          <p class="text-[var(--primary)] font-medium">Quick Response</p>
+          <p class="text-[var(--secondary)] text-xs">We reply within 24 hours</p>
+        </div>
+      </div>
+      <div>
+        <p class="text-[var(--secondary)] text-sm uppercase tracking-wider mb-2">Available</p>
+        <p class="text-3xl font-bold tracking-tight">Mon - Sat: By Appointment</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Services Overview -->
+  <section class="py-24 md:py-32 bg-[var(--surface)]">
+    <div class="max-w-[1800px] mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-[var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Our Services</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">What We Offer</h2>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service Card 1 -->
+        <div class="group p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Residential Architecture</h3>
+          <p class="text-[var(--secondary)] text-sm leading-relaxed">Custom home designs tailored to your lifestyle and site constraints.</p>
+        </div>
+        
+        <!-- Service Card 2 -->
+        <div class="group p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Interior Styling</h3>
+          <p class="text-[var(--secondary)] text-sm leading-relaxed">End-to-end interior design from concept to furniture selection.</p>
+        </div>
+        
+        <!-- Service Card 3 -->
+        <div class="group p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Vastu Consultation</h3>
+          <p class="text-[var(--secondary)] text-sm leading-relaxed">Integrating traditional Vastu principles into modern architectural plans.</p>
+        </div>
+        
+        <!-- Service Card 4 -->
+        <div class="group p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">3D Visualization</h3>
+          <p class="text-[var(--secondary)] text-sm leading-relaxed">Photorealistic renderings to help you visualize the final space before construction.</p>
+        </div>
+        
+        <!-- Service Card 5 -->
+        <div class="group p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Project Management</h3>
+          <p class="text-[var(--secondary)] text-sm leading-relaxed">Coordinating contractors, timelines, and budgets to deliver projects on schedule.</p>
+        </div>
+        
+        <!-- Service Card 6 -->
+        <div class="group p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:text-accent transition-colors">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Landscape Design</h3>
+          <p class="text-[var(--secondary)] text-sm leading-relaxed">Creating outdoor spaces that complement your architectural vision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="py-24 md:py-32 relative overflow-hidden bg-[var(--primary)]">
+    <div class="max-w-[1800px] mx-auto px-6">
+      <div class="relative z-10 max-w-2xl">
+        <p class="text-[var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Why Choose Us</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">Sophisticated Design, Client-Focused Results</h2>
+        <p class="text-[var(--surface)/70] text-lg leading-relaxed mb-8">
+          We combine architectural excellence with personalized service to deliver spaces that exceed expectations.
+        </p>
+        
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <div class="w-8 h-8 rounded-full bg-[var(--accent)] flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4m0 12v4m0-3a7 7 0 1 1 0-14a7 7 0 1 1 0 14"/>
+                <path d="M12 2s3 7 3 12a3 3 0 0 0 3 12v1a5 5 0 0 0 5-5h-2m-7.71-5.09a2.5 2.5 0 1 1 1.79 4.26l.71.71 2.74-2.75 1.42 1.42 2.75-2.74a2.5 2.5 0 1 1 1.21 3.54"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Precision & Detail</h3>
+              <p class="text-[var(--surface)/60] text-sm">Every line, curve, and proportion is meticulously considered to ensure architectural integrity and visual harmony.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-4">
+            <div class="w-8 h-8 rounded-full bg-[var(--accent)] flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4m0 12v4m0-3a7 7 0 1 1 0-14a7 7 0 1 1 0 14"/>
+                <path d="M12 2s3 7 3 12a3 3 0 0 0 3 12v1a5 5 0 0 0 5-5h-2m-7.71-5.09a2.5 2.5 0 1 1 1.79 4.26l.71.71 2.74-2.75 1.42 1.42 2.75-2.74a2.5 2.5 0 1 1 1.21 3.54"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Client-Centric Approach</h3>
+              <p class="text-[var(--surface)/60] text-sm">Your vision drives our design process. We listen, collaborate, and transform your ideas into livable reality.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-4">
+            <div class="w-8 h-8 rounded-full bg-[var(--accent)] flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4m0 12v4m0-3a7 7 0 1 1 0-14a7 7 0 1 1 0 14"/>
+                <path d="M12 2s3 7 3 12a3 3 0 0 0 3 12v1a5 5 0 0 0 5-5h-2m-7.71-5.09a2.5 2.5 0 1 1 1.79 4.26l.71.71 2.74-2.75 1.42 1.42 2.75-2.74a2.5 2.5 0 1 1 1.21 3.54"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">End-to-End Delivery</h3>
+              <p class="text-[var(--surface)/60] text-sm">From initial concept to final execution, we manage every phase with transparency and professional expertise.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section class="py-24 md:py-32 bg-[var(--surface)]">
+    <div class="max-w-[1800px] mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-[var(--secondary)] text-sm font-medium uppercase tracking-wider mb-4">Customer Reviews</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">What Clients Say</h2>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <div class="p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <p class="text-[var(--surface)/60] text-sm leading-relaxed mb-4">"Excellence DesignHub transformed our home renovation experience. Their attention to detail and commitment to our vision was exceptional. The 3D visualizations helped us make confident decisions throughout the process."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-4 h-4 rounded-full bg-accent"></div>
+            <div>
+              <p class="font-medium">Mr. &amp; Mrs. Sharma</p>
+              <p class="text-[var(--secondary)] text-xs">Surat, Gujarat</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review Card 2 -->
+        <div class="p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <p class="text-[var(--surface)/60] text-sm leading-relaxed mb-4">"From Vastu consultation to project management, every aspect was handled with professionalism. Our new home not only looks beautiful but also brings positive energy to our family."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-4 h-4 rounded-full bg-accent"></div>
+            <div>
+              <p class="font-medium">Dr. Patel</p>
+              <p class="text-[var(--secondary)] text-xs">Surat, Gujarat</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review Card 3 -->
+        <div class="p-6 rounded-2xl bg-[var(--primary)] hover:bg-[var(--accent)] transition-colors cursor-pointer">
+          <p class="text-[var(--surface)/60] text-sm leading-relaxed mb-4">"The team at Excellence DesignHub understood our lifestyle needs perfectly. Custom home design that truly reflects who we are. Highly recommended for anyone seeking architectural excellence."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-4 h-4 rounded-full bg-accent"></div>
+            <div>
+              <p class="font-medium">Mr. Desai</p>
+              <p class="text-[var(--secondary)] text-xs">Surat, Gujarat</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strong CTA Banner -->
+  <section class="py-24 md:py-32 bg-[var(--accent)]">
+    <div class="max-w-[1800px] mx-auto px-6">
+      <div class="relative overflow-hidden rounded-2xl bg-[var(--primary)]">
+        <div class="absolute inset-0"></div>
+        <div class="relative px-6 py-12">
+          <p class="text-[var(--surface)/70] text-sm font-medium uppercase tracking-wider mb-4">Ready to Transform Your Space?</p>
+          <h2 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight">Let's Create Something Exceptional Together</h2>
+          <div class="flex flex-col sm:flex-row gap-4 mt-6">
+            <a href="contact.html" class="inline-flex items-center gap-2 rounded-full border border-white px-6 py-3 text-sm font-medium text-white hover:bg-white/10 transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              Start Consultation
+            </a>
+            <a href="tel:098241 48449" class="inline-flex items-center gap-2 rounded-full border border-white px-6 py-3 text-sm font-medium text-white hover:bg-white/10 transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 0 16.32a8.36 8.36 0 0 0 3.32 1.63 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A2 2 0 0 1 1.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 16 1.68a8.36 8.36 0 0 0-3.32 1.62 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A19.5 19.5 0 0 1 7 2c0 6.93 5.66 12.5 12.6 12.58z"/>
+              </svg>
+              Call Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared Footer -->
+  <footer class="bg-[var(--primary)] py-20 border-t border-slate-900/20">
+    <div class="max-w-[1800px] mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+        <!-- Brand Column -->
+        <div class="col-span-1">
+          <div class="flex items-center gap-3 mb-6">
+            <!-- Inline SVG Brand Mark -->
+            <svg class="w-8 h-8 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="7.5"/>
+              <path d="M12 2a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 6a1 1 0 0 1 1 1v4a1 1 0 0 1-2 0v-4a1 1 0 0 1 1-1zm0 10a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zm-6-8a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-6z"/>
+            </svg>
+            <span class="text-xl font-bold text-white">Excellence DesignHub</span>
+          </div>
+          <p class="text-[var(--surface)/60] text-sm leading-relaxed">
+            Architectural design studio specializing in residential and commercial spaces with Vastu-integrated designs.
+          </p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-bold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Home</a></li>
+            <li><a href="about.html" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">About</a></li>
+            <li><a href="services.html" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Services</a></li>
+            <li><a href="reviews.html" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Reviews</a></li>
+            <li><a href="contact.html" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Contact</a></li>
+          </ul>
+        </div>
+        
+        <!-- Services Column -->
+        <div>
+          <h3 class="font-bold text-white mb-4">Services</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Residential Architecture</a></li>
+            <li><a href="#" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Interior Styling</a></li>
+            <li><a href="#" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Vastu Consultation</a></li>
+            <li><a href="#" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">3D Visualization</a></li>
+            <li><a href="#" class="text-[var(--surface)/50] hover:text-white transition-colors text-sm">Project Management</a></li>
+          </ul>
+        </div>
+        
+        <!-- Address Column -->
+        <div>
+          <h3 class="font-bold text-white mb-4">Contact</h3>
+          <p class="text-[var(--surface)/50] text-sm mb-2 flex items-center gap-2">
+            <svg class="w-4 h-4 text-[var(--surface)/50]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 0 16.32a8.36 8.36 0 0 0 3.32 1.63 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A2 2 0 0 1 1.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .7 2.81 2 2 0 0 1-.45 2.34A8.36 8.36 0 0 0 16 1.68a8.36 8.36 0 0 0-3.32 1.62 2 2 0 0 1-.44 2.36 19.79 19.79 0 0 1-8.66 3.07A19.5 19.5 0 0 1 7 2c0 6.93 5.66 12.5 12.6 12.58z"/>
+            </svg>
+            U M road, 2nd floor Thirth house , behind New tulsi kirana store Near bread liner circle, New Bhatar Rd, Surat, Gujarat 395017
+          </p>
+          <p class="text-[var(--surface)/50] text-sm mb-2 flex items-center gap-2">
+            <svg class="w-4 h-4 text-[var(--surface)/50]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            098241 48449
+          </p>
+          <p class="text-[var(--surface)/50] text-sm">
+            Mon - Sat: By Appointment
+          </p>
+        </div>
+        
+        <!-- Social/Newsletter Column -->
+        <div>
+          <h3 class="font-bold text-white mb-4">Stay Updated</h3>
+          <p class="text-[var(--surface)/50] text-sm mb-4">Join our design community for the latest updates and inspiration.</p>
+          <div class="flex gap-2">
+            <a href="#" class="w-10 h-10 rounded-full border border-[var(--surface)/30] hover:border-white transition-colors flex items-center justify-center text-[var(--surface)/30] hover:text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-[var(--surface)/30] hover:border-white transition-colors flex items-center justify-center text-[var(--surface)/30] hover:text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                <circle cx="4.5" cy="4.5" r="3.5"/>
+                <circle cx="19.5" cy="4.5" r="3.5"/>
+              </svg>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-[var(--surface)/30] hover:border-white transition-colors flex items-center justify-center text-[var(--surface)/30] hover:text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                <circle cx="4.5" cy="4.5" r="3.5"/>
+                <circle cx="19.5" cy="4.5" r="3.5"/>
+                <path d="M2 4.27l2.15 2.15m15.54-1.52l2.15 2.15M2 15.38l2.15 2.15m15.54-1.52l2.15 2.15M2 26.38l2.15 2.15m15.54-1.52l2.15 2.15"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-900/20 text-center">
+        <p class="text-[var(--surface)/40] text-sm">© 2024 Excellence DesignHub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom WhatsApp Button -->
+  <a href="https://wa.me/919824148449" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-accent/10 hover:bg-accent/20 p-3 transition-colors" aria-label="WhatsApp us">
+    <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+      <polyline points="22 4 12 14.01 9 11.01"/>
+    </svg>
+    <span class="text-sm font-medium text-[var(--accent)]">WhatsApp</span>
+  </a>
+
+  <!-- Shared Script -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', function() {
+        const isExpanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !isExpanded);
+        mobileMenu.class.toggle('hidden');
+      });
+    }
+    
+    // Close mobile menu on link click
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.class.add('hidden');
+        if (mobileMenuBtn) {
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+    
+    // Intersection Observer for scroll reveal
+    const revealElements = document.querySelectorAll('.reveal-element');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('hidden');
+          entry.target.classList.add('reveal-element');
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+    
+    revealElements.forEach(el => {
+      // If already in viewport, make visible immediately
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom >= 0) {
+        el.classList.remove('hidden');
+      } else {
+        el.classList.add('hidden');
+        revealObserver.observe(el);
+      }
+    });
+    
+    // WhatsApp button mobile optimization
+    const waButton = document.querySelector('a[href*="wa.me"]');
+    if (waButton) {
+      waButton.addEventListener('click', (e) => {
+        // Already linking to real WhatsApp URL, no extra action needed
+      });
+    }
+  </script>
+</body>
+</html>

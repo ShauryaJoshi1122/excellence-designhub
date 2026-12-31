@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Excellence DesignHub</title>
+  <meta name="description" content="Contact Excellence DesignHub for architectural design, interior styling, Vastu consultation, 3D visualization, and project management. Book a consultation or call us.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Excellence DesignHub">
+  <meta property="og:description" content="Contact Excellence DesignHub for architectural design, interior styling, Vastu consultation, 3D visualization, and project management.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://excellencedesinhub.com/contact.html">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..30,400;0,9..30,700;1,9..30,400;1,9..30,700&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <!-- TailwindCDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: "#1F2937",
+          secondary: "#6B7280",
+          accent: "#EF4444",
+          surface: "#F8FAFC",
+          ink: "#0F172A"
+        },
+        fontFamily: {
+          heading: ["Fraunces", "serif"],
+          sans: ["Plus Jakarta Sans", "sans-serif"]
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Icon (compact) -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <path d="M6 12l4 4l4-4"/>
+          <circle cx="16" cy="16" r="4"/>
+        </svg>
+        <span class="text-primary text-lg font-heading font-medium">Excellence DesignHub</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="relative text-secondary hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="relative text-secondary hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="relative text-secondary hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="relative text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:098241 48449" class="relative inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-sm font-medium text-primary hover:bg-primary/20 transition-colors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92a5 5 0 0 1-4.94 1c-1.1.5-1.98.77-2.83.98a4.5 4.5 0 0 1-1.02-.25c-.78-.48-1.59-.95-2.41-1.29a4.5 4.5 0 0 1-1.29-1.02c-.5-.78-.77-1.98-.98-2.83a5 5 0 0 1 1-4.94c.5-1.1.77-1.98.98-2.83a4.5 4.5 0 0 1 .25-1.02c.48-.78.95-1.59 1.29-2.41a4.5 4.5 0 0 1 1.29-1.02c.78-.5 1.98-.77 2.83-.98m-2.57-1.75a7 7 0 0 0-5.3 1.58c-.28-.55-.55-.99-.85-1.33a5.5 5.5 0 0 0-1.97-.58c-.56 0-.96.37-1.22.93a5.5 5.5 0 0 0-.58 1.97c0 .56.37.96.93 1.22m1.75 6.78a7 7 0 0 1-5.3-1.58c.28.55.55.99.85 1.33a5.5 5.5 0 0 1 1.97.58c.56 0 .93-.37 1.22-.93a5.5 5.5 0 0 1 .58-1.97c0-.56-.37-.96-.93-1.22m6.95-.08a5 5 0 0 1-4.68 1.33A5.5 5.5 0 0 0 12 16.5a5.5 5.5 0 0 0 1.08 3.11 5 5 0 0 1-1.95.15 5.5 5.5 0 0 0-3.3 3.06 5 5 0 0 1-4.68-.83M2 4.94a7 7 0 0 1 5.33 6.86A5.5 5.5 0 0 1 2 8.22a7 7 0 0 1 5.33-6.86 5.5 5.5 0 0 0-.37-1.26 5.5 5.5 0 0 0-1.18-.13 5.5 5.5 0 0 0-3.06-1.95 5 5 0 0 1-.15-3.3z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center rounded-full border border-accent bg-accent/10 px-4 py-2 text-sm font-medium text-accent hover:bg-accent/20 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden flex flex-col gap-2 p-2" aria-label="Open menu">
+      <span class="w-6 h-0.5 bg-primary rounded"></span>
+      <span class="w-6 h-0.5 bg-primary rounded"></span>
+      <span class="w-6 h-0.5 bg-primary rounded"></span>
+    </button>
+  </header>
+
+  <!-- ============================= MOBILE DRAWER ============================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-primary overflow-y-auto">
+    <div class="flex flex-col h-full p-6">
+      <button id="mobileCloseBtn" class="absolute top-4 right-4 text-primary hover:text-accent transition-colors" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-6 text-lg">
+        <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="text-accent font-medium">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-200/50">
+        <h3 class="font-medium text-primary mb-3">Contact</h3>
+        <p class="text-sm text-secondary">U M road, 2nd floor Thirth house , behind New tulsi kirana store Near bread liner circle, New Bhatar Rd, Surat, Gujarat 395017</p>
+        <p class="text-sm text-secondary">Mon - Sat: By Appointment / Call for Hours</p>
+        <a href="tel:098241 48449" class="relative inline-block mt-2 inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-sm font-medium text-primary hover:bg-primary/20 transition-colors">
+          Call: 098241 48449
+        </a>
+        <a href="https://wa.me/919824148449" target="_blank" rel="noopener noreferrer" class="relative inline-block mt-2 inline-flex items-center rounded-full border border-secondary/30 bg-secondary/5 px-4 py-2 text-sm font-medium text-secondary hover:bg-secondary/10 transition-colors">
+          WhatsApp: 919824148449
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================= HERO SECTION ============================= -->
+  <section class="pt-20 pb-16 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Get In Touch</p>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-black leading-tight mb-6">
+            Contact &amp; Booking
+          </h1>
+          <p class="text-secondary text-lg mb-8 max-w-xl">
+            Have a project in mind? Reach out to discuss your architectural needs, schedule a consultation, or learn more about our services.
+          </p>
+          <div class="space-y-3">
+            <a href="tel:098241 48449" class="inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-5 py-2.5 text-sm font-medium text-primary hover:bg-primary/20 transition-colors">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92a5 5 0 0 1-4.94 1c-1.1.5-1.98.77-2.83.98a4.5 4.5 0 0 1-1.02-.25c-.78-.48-1.59-.95-2.41-1.29a4.5 4.5 0 0 1-1.29-1.02c-.5-.78-.77-1.98-.98-2.83a5 5 0 0 1 1-4.94c.5-1.1.77-1.98.98-2.83a4.5 4.5 0 0 1 .25-1.02c.48-.78.95-1.59 1.29-2.41a4.5 4.5 0 0 1 1.29-1.02c.78-.5 1.98-.77 2.83-.98m-2.57-1.75a7 7 0 0 0-5.3 1.58c-.28-.55-.55-.99-.85-1.33a5.5 5.5 0 0 0-1.97-.58c-.56 0-.96.37-1.22.93a5.5 5.5 0 0 0-.58 1.97c0 .56.37.96.93 1.22m1.75 6.78a7 7 0 0 1-5.3-1.58c.28.55.55.99.85 1.33a5.5 5.5 0 0 1 1.97.58c.56 0 .93-.37 1.22-.93a5.5 5.5 0 0 1 .58-1.97c0-.56-.37-.96-.93-1.22m6.95-.08a5 5 0 0 1-4.68 1.33A5.5 5.5 0 0 0 12 16.5a5.5 5.5 0 0 0 1.08 3.11 5 5 0 0 1-1.95.15 5.5 5.5 0 0 0-3.3 3.06 5 5 0 0 1-4.68-.83M2 4.94a7 7 0 0 1 5.33 6.86A5.5 5.5 0 0 1 2 8.22a7 7 0 0 1 5.33-6.86 5.5 5.5 0 0 0-.37-1.26 5.5 5.5 0 0 0-1.18-.13 5.5 5.5 0 0 0-3.06-1.95 5 5 0 0 1-.15-3.3z"/>
+              </svg>
+              Call: 098241 48449
+            </a>
+            <a href="https://wa.me/919824148449" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-full border border-secondary/30 bg-secondary/5 px-5 py-2.5 text-sm font-medium text-secondary hover:bg-secondary/10 transition-colors">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2.01 5.84a16 16 0 0 1 14.84-5.33A8.5 8.5 0 0 1 12 2.5h1a8.5 8.5 0 0 1 8.27 1.85c.45.22.82.5.98.88.16.36.25.55.25.84 0 2.82-1.78 5.96-5.33 8.75-.45.24-.86.47-1.32.63a6.3 6.3 0 0 0-.78.35c-.18.12-.37.22-.57.28-.45.13-.86.25-1.25.33a10.5 10.5 0 0 1-1.53-.25c-.18-.03-.37-.05-.56-.05-.29 0-.53.06-.72.15a5.5 5.5 0 0 0-.38.55 5.5 5.5 0 0 0 .11 1.09c.23-.17.49-.33.68-.57a5.5 5.5 0 0 0 .18-1.22 5.5 5.5 0 0 0-.93-.75m10.18.75a5.5 5.5 0 0 0-.38-.55 5.5 5.5 0 0 0-.11-1.09 5.5 5.5 0 0 0-.72-.15 5.5 5.5 0 0 0-.57-.28 5.5 5.5 0 0 0-.33-.13c-.45-.17-.87-.3-.12-.63a6.3 6.3 0 0 0 .78-.35c.18.12.37.22.57.28.45.13.86.25 1.25.33a10.5 10.5 0 0 1 1.53.25c.18.03.37.05.56.05.29 0 .53-.06.72-.15a5.5 5.5 0 0 0 .38-.55 5.5 5.5 0 0 0-.11-1.09c-.23.17-.49.33-.68.57a5.5 5.5 0 0 0-.18 1.22 5.5 5.5 0 0 0 .93.75"/>
+              </svg>
+              WhatsApp: 919824148449
+            </a>
+          </div>
+        </div>
+        <!-- Quick Action Cards -->
+        <div class="space-y-4">
+          <div class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+            <h3 class="font-heading font-semibold text-primary mb-3">Quick Actions</h3>
+            <ul class="space-y-2 text-sm text-secondary">
+              <li class="flex items-center gap-2">
+                <a href="tel:098241 48449" class="text-primary hover:text-accent transition-colors">Click to Call</a>
+              </li>
+              <li class="flex items-center gap-2">
+                <a href="https://wa.me/919824148449" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-accent transition-colors">WhatsApp</a>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-primary">Business Hours: Mon - Sat: By Appointment / Call for Hours</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="text-primary">Address: U M road, 2nd floor Thirth house , behind New tulsi kirana store Near bread liner circle, New Bhatar Rd, Surat, Gujarat 395017</span>
+              </li>
+            </ul>
+          </div>
+          <div class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+            <h3 class="font-heading font-semibold text-primary mb-3">Location</h3>
+            <div class="mt-4">
+              <iframe
+                src="https://maps.google.com/maps?q=Excellence%20DesignHub%20U%20M%20road%2C%202nd%20floor%20Thirth%20house%20%2C%20behind%20New%20tulsi%20kirana%20store%20Near%20bread%20liner%20circle%2C%20New%20Bhatar%20Rd%2C%20Surat%2C%20Gujarat%20395017&output=embed"
+                width="100%" height="200" style="border:0;"
+                allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              <p class="mt-3 text-xs text-secondary">
+                <a href="https://www.google.com/maps/place/Excellence+DesignHub/data!4m7!3m6!1s0x3be04f284ec807af:0x875885b2fb671c9d!8m2!3d21.1609277!4d72.8056555!16s%2Fg%2F11hnsld0hb" target="_blank" rel="noopener noreferrer" class="underline hover:text-primary transition-colors">
+                  Open in Google Maps
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= BOOKING FORM SECTION ============================= -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Book a Consultation</p>
+          <h2 class="text-3xl md:text-4xl font-heading font-bold leading-tight mb-6">
+            Let's Discuss Your Project
+          </h2>
+          <p class="text-secondary text-lg mb-8 max-w-xl">
+            Fill out the form below and we'll get back to you within 24 hours to schedule your consultation.
+          </p>
+          <!-- Inline Confirmation Box (hidden by default) -->
+          <div id="confirmationBox" class="rounded-2xl bg-primary/10 border border-primary/20 p-6 mb-8 hidden">
+            <div class="flex items-start gap-3">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 flex-shrink-0">
+                <path d="M20 6L9 29h5v5H9v5h5l-5 5-5-5v-5h5z"/>
+              </svg>
+              <div>
+                <p class="font-medium text-primary">Thank you!</p>
+                <p class="text-secondary small">We've received your inquiry. A member of our team will contact you shortly to confirm your booking.</p>
+              </div>
+            </div>
+          </div>
+          <form id="bookingForm" novalidate>
+            <div class="space-y-4">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-primary mb-2">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required
+                  class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary transition-colors"
+                  placeholder="John Doe">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-primary mb-2">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                  class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary transition-colors"
+                  placeholder="+91 98241 48449">
+              </div>
+              <div>
+                <label for="service" class="block text-sm font-medium text-primary mb-2">Service Interest</label>
+                <select id="service" name="service" required
+                  class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary transition-colors appearance-none bg-white">
+                  <option value="" disabled selected>Select a service</option>
+                  <!-- Populated by JS -->
+                </select>
+              </div>
+              <div>
+                <label for="preferredDate" class="block text-sm font-medium text-primary mb-2">Preferred Date &amp; Time</label>
+                <input type="datetime-local" id="preferredDate" name="preferredDate"
+                  class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium text-primary mb-2">Message (Optional)</label>
+                <textarea id="message" name="message"
+                  class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary resize-y transition-colors"
+                  rows="3" placeholder="Tell us about your project..."></textarea>
+              </div>
+              <button type="submit"
+                class="w-full rounded-2xl bg-primary px-6 py-3 text-white font-medium font-heading text-sm hover:bg-primary/90 transition-colors">
+                Submit Inquiry
+              </button>
+            </div>
+          </form>
+        </div>
+        <!-- Right-side card with summary preview -->
+        <div class="rounded-2xl bg-white p-8 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Form Preview</p>
+          <div id="formPreview" class="space-y-4 text-sm text-secondary">
+            <p class="text-primary">Fill the form to see a preview here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SERVICES SUMMARY ============================= -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+          <h3 class="font-heading font-semibold text-primary mb-4">Our Services</h3>
+          <ul class="space-y-3 text-secondary">
+            <li class="flex items-start gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 flex-shrink-0 text-accent">
+                <rect x="3" y="4" width="20" height="20" rx="2"/>
+                <path d="M7 8l5 5 5-5"/>
+              </svg>
+              <div>
+                <p class="font-medium">Residential Architecture</p>
+                <p class="text-xs">Custom home designs tailored to your lifestyle and site constraints.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 flex-shrink-0 text-accent">
+                <rect x="3" y="4" width="20" height="20" rx="2"/>
+                <path d="M7 8l5 5 5-5"/>
+              </svg>
+              <div>
+                <p class="font-medium">Interior Styling</p>
+                <p class="text-xs">End-to-end interior design from concept to furniture selection.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 flex-shrink-0 text-accent">
+                <rect x="3" y="4" width="20" height="20" rx="2"/>
+                <path d="M7 8l5 5 5-5"/>
+              </svg>
+              <div>
+                <p class="font-medium">Vastu Consultation</p>
+                <p class="text-xs">Integrating traditional Vastu principles into modern architectural plans.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+          <h3 class="font-heading font-semibold text-primary mb-4">More Services</h3>
+          <ul class="space-y-3 text-secondary">
+            <li class="flex items-start gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 flex-shrink-0 text-accent">
+                <rect x="3" y="4" width="20" height="20" rx="2"/>
+                <path d="M7 8l5 5 5-5"/>
+              </svg>
+              <div>
+                <p class="font-medium">3D Visualization</p>
+                <p class="text-xs">Photorealistic renderings to help you visualize the final space before construction.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mt-1 flex-shrink-0 text-accent">
+                <rect x="3" y="4" width="20" height="20" rx="2"/>
+                <path d="M7 8l5 5 5-5"/>
+              </svg>
+              <div>
+                <p class="font-medium">Project Management</p>
+                <p class="text-xs">Coordinating contractors, timelines, and budgets to deliver projects on schedule.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= MICRO-INTERACTIONS & FOOTER ============================= -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileDrawer.class.remove('hidden');
+      mobileDrawer.class.add('flex');
+    });
+
+    mobileCloseBtn.addEventListener('click', () => {
+      mobileDrawer.class.add('hidden');
+      mobileDrawer.class.remove('flex');
+    });
+
+    // Close drawer on link click
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.class.add('hidden');
+        mobileDrawer.class.remove('flex');
+      });
+    });
+  </script>
+
+  <script>
+    // Service dropdown population
+    const services = [
+      { name: "Residential Architecture", short: "Custom home designs tailored to your lifestyle and site constraints.", benefit: "A home that reflects your personality and maximizes your plot's potential." },
+      { name: "Interior Styling", short: "End-to-end interior design from concept to furniture selection.", benefit: "Seamless living spaces where architecture and decor harmonize perfectly." },
+      { name: "Vastu Consultation", short: "Integrating traditional Vastu principles into modern architectural plans.", benefit: "Harmonious living environments that promote well-being and prosperity." },
+      { name: "3D Visualization", short: "Photorealistic renderings to help you visualize the final space before construction.", benefit: "Informed decision-making and reduced costly changes during the build phase." },
+      { name: "Project Management", short: "Coordinating contractors, timelines, and budgets to deliver projects on schedule.", benefit: "Stress-free construction with transparent progress and cost control." }
+    ];
+
+    const serviceSelect = document.getElementById('service');
+    services.forEach(s => {
+      const option = document.createElement('option');
+      option.value = s.name;
+      option.textContent = s.name;
+      serviceSelect.appendChild(option);
+    });
+
+    // Form submission with vanilla JS validation
+    const bookingForm = document.getElementById('bookingForm');
+    const confirmationBox = document.getElementById('confirmationBox');
+    const formPreview = document.getElementById('formPreview');
+
+    bookingForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const preferredDate = document.getElementById('preferredDate').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      // Validation
+      if (!fullName || !phone || !service || !preferredDate) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      // Build summary text for WhatsApp
+      const summary = `*New Booking Inquiry*\n\n*Name:* ${fullName}\n*Phone:* ${phone}\n*Service:* ${service}\n*Preferred Date/Time:* ${preferredDate}\n*Message:* ${message || 'No additional message'}`;
+
+      // Show inline confirmation
+      confirmationBox.class.remove('hidden');
+      confirmationBox.class.add('flex');
+
+      // Update preview
+      formPreview.innerHTML = `
+        <p class="font-medium">Name: ${fullName}</p>
+        <p>Phone: ${phone}</p>
+        <p>Service: ${service}</p>
+        <p>Preferred Date/Time: ${preferredDate}</p>
+        ${message ? `<p>Message: ${message}</p>` : ''}
+      `;
+
+      // Open WhatsApp if phone_norm exists (we use full phone)
+      const phoneNorm = phone.replace(/\s+/g, '');
+      if (phoneNorm) {
+        const whatsappUrl = `https://wa.me/${phoneNorm}?text=${encodeURIComponent(summary)}`;
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      }
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+          entry.target.classList.remove('opacity-0', 'translate-y-2');
+        }
+      });
+    }, observerOptions);
+
+    // Reveal elements on load
+    document.querySelectorAll('.reveal').forEach(el => {
+      el.classList.add('opacity-0', 'translate-y-2', 'transition-opacity', 'transition-transform', 'duration-500');
+      observer.observe(el);
+    });
+
+    // Ensure elements stay visible if already in viewport
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.reveal').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.classList.remove('opacity-0', 'translate-y-2');
+          el.classList.add('opacity-100', 'translate-y-0');
+        }
+      });
+    });
+  </script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919824148449" target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-6 right-6 z-50 rounded-full bg-primary p-3 hover:bg-primary/90 transition-colors shadow-lg shadow-slate-900/5">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M2.01 5.84a16 16 0 0 1 14.84-5.33A8.5 8.5 0 0 1 12 2.5h1a8.5 8.5 0 0 1 8.27 1.85c.45.22.82.5.98.88.16.36.25.55.25.84 0 2.82-1.78 5.96-5.33 8.75-.45.24-.86.47-1.32.63a6.3 6.3 0 0 0-.78.35c-.18.12-.37.22-.57.28-.45.13-.86.25-1.25.33a10.5 10.5 0 0 1-1.53-.25c-.18-.03-.37-.05-.56-.05-.29 0-.53.06-.72.15a5.5 5.5 0 0 0-.38.55 5.5 5.5 0 0 0 .11 1.09c.23-.17.49-.33.68-.57a5.5 5.5 0 0 0 .18-1.22 5.5 5.5 0 0 0-.93-.75m10.18.75a5.5 5.5 0 0 0-.38-.55 5.5 5.5 0 0 0-.11-1.09 5.5 5.5 0 0 0-.72-.15 5.5 5.5 0 0 0-.57-.28 5.5 5.5 0 0 0-.33-.13c-.45-.17-.87-.3-.12-.63a6.3 6.3 0 0 0 .78-.35c.18.12.37.22.57.28.45.13.86.25 1.25.33a10.5 10.5 0 0 1 1.53.25c.18.03.37.05.56.05.29 0 .53-.06.72-.15a5.5 5.5 0 0 0 .38-.55 5.5 5.5 0 0 0-.11-1.09c-.23.17-.49.33-.68.57a5.5 5.5 0 0 0-.18 1.22 5.5 5.5 0 0 0 .93.75"/>
+    </svg>
+  </a>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="bg-primary/5 border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="font-heading font-semibold text-primary mb-4">Excellence DesignHub</h3>
+          <p class="text-secondary text-sm">
+            Architectural design studio dedicated to creating spaces that elevate living. We combine functionality with aesthetics to design homes and interiors that reflect your unique lifestyle.
+          </p>
+          <p class="text-xs text-secondary mt-4">
+            © 2024 Excellence DesignHub. All rights reserved.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-heading font-medium text-primary mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-secondary">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-start md-items-end gap-4 text-xs text-secondary">
+        <p>Excellence DesignHub</p>
+        <div>
+          <p>U M road, 2nd floor Thirth house , behind New tulsi kirana store Near bread liner circle, New Bhatar Rd, Surat, Gujarat 395017</p>
+          <p>Mon - Sat: By Appointment / Call for Hours</p>
+          <p>Phone: 098241 48449</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

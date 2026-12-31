@@ -1,0 +1,43 @@
+{
+  "niche": "architectural design",
+  "tone": "sophisticated, client-focused",
+  "tagline": "Designing spaces that elevate living",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#6B7280",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "ED",
+  "services": [
+    {
+      "name": "Residential Architecture",
+      "short": "Custom home designs tailored to your lifestyle and site constraints.",
+      "benefit": "A home that reflects your personality and maximizes your plot's potential."
+    },
+    {
+      "name": "Interior Styling",
+      "short": "End-to-end interior design from concept to furniture selection.",
+      "benefit": "Seamless living spaces where architecture and decor harmonize perfectly."
+    },
+    {
+      "name": "Vastu Consultation",
+      "short": "Integrating traditional Vastu principles into modern architectural plans.",
+      "benefit": "Harmonious living environments that promote well-being and prosperity."
+    },
+    {
+      "name": "3D Visualization",
+      "short": "Photorealistic renderings to help you visualize the final space before construction.",
+      "benefit": "Informed decision-making and reduced costly changes during the build phase."
+    },
+    {
+      "name": "Project Management",
+      "short": "Coordinating contractors, timelines, and budgets to deliver projects on schedule.",
+      "benefit": "Stress-free construction with transparent progress and cost control."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
